@@ -1,0 +1,42 @@
+# Qt Creator
+*.pro.user*
+*.pri.user*
+*.qbs.user*
+.qtcreator/
+*.autosave
+
+# qmake
+/build*/
+**/build-*/
+**/build/
+.qmake.stash
+.qmake.cache
+Makefile
+Makefile.Debug
+Makefile.Release
+moc_*.cpp
+moc_predefs.h
+*.moc
+ui_*.h
+qrc_*.cpp
+object_script.*.Release
+object_script.*.Debug
+
+# Compilers and IDEs
+debug/
+release/
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.idb
+*.res
+*.a
+*.lib
+/submission/submission
+/tests/tests
+.vs/
+.idea/
+.DS_Store
+Thumbs.db

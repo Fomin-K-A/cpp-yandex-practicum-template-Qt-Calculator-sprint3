@@ -10,7 +10,7 @@ SUBMISSION_PATH = ../submission
 DEFINES += "PRAC_TESTS"
 
 isEmpty(MOCK_LIB) {
-     MOCK_LIB = C:/Qt/Dev_Qt/cpp-qt-template-practicum-2025/mocks_library
+    MOCK_LIB = $$PWD/../mocks_library
 }
 
 INCLUDEPATH += $$SUBMISSION_PATH

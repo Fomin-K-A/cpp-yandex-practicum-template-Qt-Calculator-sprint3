@@ -22,7 +22,7 @@
    </font>
   </property>
   <property name="windowTitle">
-   <string>РљР°Р»СЊРєСѓР»СЏС‚РѕСЂ</string>
+   <string>Калькулятор</string>
   </property>
   <widget class="QWidget" name="centralwidget">
    <layout class="QGridLayout" name="gridLayout" rowstretch="0,0,0,0,0,0,0,0,0,0" columnstretch="0,2,2,2,0,3">
